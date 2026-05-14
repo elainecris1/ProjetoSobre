@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProjetoSobre.SobrePage"
+             Title="Sobre">
+
+    <VerticalStackLayout
+        VerticalOptions="Center"
+        HorizontalOptions="Center"
+        Spacing="20"
+        Padding="30">
+
+        <Label
+            Text="Projeto MAUI"
+            FontSize="30"
+            FontAttributes="Bold"
+            TextColor="Purple"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Desenvolvido por Elaine Cristina Dias de Almeida"
+            FontSize="20"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Curso Técnico em Desenvolvimento de Sistemas"
+            FontSize="18"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Ano: 2026"
+            FontSize="18"
+            HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
